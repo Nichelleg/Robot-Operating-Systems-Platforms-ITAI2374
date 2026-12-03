@@ -277,7 +277,8 @@ is completed.*
 - [Deep Learning](https://github.com/Nichelleg/DeepLearning-ITAI2376)
 - [Data Science](https://github.com/Nichelleg/DataScience-ITAI2377)
 - [Database Theory & Design](https://github.com/Nichelleg/DatabaseTheory-ITSE1346)
-
+- Machine Learning
+- Natural Language Processing
 ---
 
 *This repository is maintained as part of my ongoing
