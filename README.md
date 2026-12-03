@@ -56,17 +56,13 @@ with robotics and intelligent automation.
 - Collaborative problem-solving
 - Git and GitHub
 
-*This section includes technologies and concepts being
-explored during the semester. Practical implementations
-will be added as the coursework progresses.*
-
 ---
 
 ## Featured Project: PiDog Robotic Platform
 
 **Project:** SunFounder PiDog Assembly, Configuration & Testing  
 **Platform:** Raspberry Pi 5 + PiDog  
-**Status:** Mechanical Assembly Completed — Testing Pending
+**Status:** Mechanical Assembly Completed 
 
 ### Project Overview
 
@@ -116,7 +112,7 @@ directly influence how the robot will move once programmed.
 
 ### Phase 2: Configuration & Testing
 
-Planned work includes:
+Work included:
 
 - Initial PiDog startup and configuration.
 - Verifying hardware connections.
@@ -124,9 +120,6 @@ Planned work includes:
 - Evaluating basic robotic movements.
 - Troubleshooting hardware and software issues.
 - Documenting observations and results.
-
-*Testing results will be added after the laboratory
-activities are completed.*
 
 ### Phase 3: Programming & Intelligent Control
 
@@ -154,7 +147,7 @@ Coursework includes:
 
 ## Learning Objectives
 
-Through this course, I am developing the ability to:
+Through this course, I developed the ability to:
 
 1. Understand the architecture of robotic systems.
 2. Identify the functions of robotic hardware components.
