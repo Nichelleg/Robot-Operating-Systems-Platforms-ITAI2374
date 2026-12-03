@@ -135,13 +135,13 @@ Coursework includes:
 
 ## Coursework & Laboratory Activities
 
-| Activity | Focus | Status |
-|----------|-------|--------|
-| PiDog Assembly | Mechanical construction and component integration | Completed |
-| Servo Calibration | Servo positioning and alignment during assembly | Introduced |
-| PiDog Configuration | Hardware and software setup | Pending |
-| PiDog Testing | Initial movement and functionality testing | Pending |
-| Robotics Programming | Robot control and automation | Upcoming |
+| Activity | Focus | 
+|----------|-------|
+| PiDog Assembly | Mechanical construction and component integration | 
+| Servo Calibration | Servo positioning and alignment during assembly | 
+| PiDog Configuration | Hardware and software setup | 
+| PiDog Testing | Initial movement and functionality testing | 
+| Robotics Programming | Robot control and automation | 
 
 ---
 
