@@ -4,7 +4,6 @@
 Bachelor of Applied Technology — AI & Robotics  
 Houston City College | Fall 2026  
 **Instructor:** Professor Sitaram Ayyagari  
-**Course Status:** In Progress
 
 ---
 
