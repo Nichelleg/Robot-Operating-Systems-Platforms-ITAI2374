@@ -81,8 +81,6 @@ to support robotic movement and control.
 
 ### Phase 1: Mechanical Assembly
 
-**Status: Completed**
-
 Our team assembled the PiDog over several laboratory
 sessions, following the hardware assembly process and
 integrating the Raspberry Pi 5.
@@ -118,8 +116,6 @@ directly influence how the robot will move once programmed.
 
 ### Phase 2: Configuration & Testing
 
-**Status: Pending**
-
 Planned work includes:
 
 - Initial PiDog startup and configuration.
@@ -134,18 +130,13 @@ activities are completed.*
 
 ### Phase 3: Programming & Intelligent Control
 
-**Status: Upcoming**
-
-Future coursework may include:
+Coursework includes:
 
 - Python-based robotic control.
 - Sensor integration.
 - Automated movement sequences.
 - Interaction with the surrounding environment.
 - Exploring AI capabilities in robotic systems.
-
-*Specific implementations will be documented as they
-are assigned and completed.*
 
 ---
 
@@ -201,10 +192,6 @@ Completing an assembly is an accomplishment, but
 understanding why each component is necessary and
 how it contributes to the robot's operation is
 the more important learning objective.
-
-As the semester progresses, I look forward to
-connecting the mechanical assembly experience
-with programming, testing, and intelligent control.
 
 ---
 
