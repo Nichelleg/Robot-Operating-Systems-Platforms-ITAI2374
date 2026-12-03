@@ -1,9 +1,9 @@
 # Robot Operating Systems & Platforms | ITAI 2374
 
 **Nichelle Graf**  
-Bachelor of Applied Technology — Applied AI & Robotics  
+Bachelor of Applied Technology — AI & Robotics  
 Houston City College | Fall 2026  
-**Instructor:** Professor Ayyagari  
+**Instructor:** Professor Sitaram Ayyagari  
 **Course Status:** In Progress
 
 ---
