@@ -225,19 +225,21 @@ Robotics-ITAI2374/
 |
 |-- README.md
 |
-|-- Labs/
+|-- Labs & Assignments/
 |
 |-- PiDog/
 |   |-- Assembly/
 |   |-- Configuration/
 |   |-- Testing/
 |   |-- Programming/
+    |-- Documentation/
+    |-- Media/
+    |   |-- Photos/
+    |   |-- Videos/
 |
-|-- Documentation/
-|
-|-- Media/
-    |-- Photos/
-    |-- Videos/
+|-- PiDog FINAL PROJECT/
+|   |-- Presentation
+|   |-- Documentation
 ```
 
 ---
