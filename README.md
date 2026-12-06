@@ -218,7 +218,7 @@ This repository will be expanded to include:
 - Testing observations
 - Project demonstrations
 
-### Suggested Repository Structure
+### Repository Structure
 
 ```text
 Robotics-ITAI2374/
@@ -239,9 +239,6 @@ Robotics-ITAI2374/
     |-- Photos/
     |-- Videos/
 ```
-
-*Folders and project files will be added as coursework
-is completed.*
 
 ---
 
